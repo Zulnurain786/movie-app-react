@@ -1,0 +1,38 @@
+.dynamic_form {
+  display: grid;
+  align-items: start;
+}
+
+.df_field {
+  display: flex;
+  flex-direction: column;
+}
+
+.df_label {
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+  color: var(--muted);
+}
+
+.df_field input, .df_field select {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(0,0,0,0.1);
+  background: var(--card);
+  color: var(--text);
+}
+
+.df_actions {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.df_actions button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
